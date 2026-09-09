@@ -1,5 +1,5 @@
 (() => {
-  const ASSETS = '/assets/';
+  const ASSETS = new URL('.', document.currentScript.src).href;
 
   const links = {
     asa: 'https://automotive-skills-alliance.eu/',

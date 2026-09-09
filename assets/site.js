@@ -1,6 +1,5 @@
 (() => {
-  const BASE = '/';
-  const ASSETS = '/assets/';
+  const ASSETS = new URL('.', document.currentScript.src).href;
   const active = document.body.dataset.page || '';
   const header = document.querySelector('.sr-site-header');
   if (!header) return;

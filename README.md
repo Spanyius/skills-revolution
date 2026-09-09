@@ -6,7 +6,7 @@ No WordPress, PHP, build step, database, or content API is required. Every page 
 
 Upload the complete repository contents to the domain's public web directory, with `index.html` at its root. Keep the `assets/` directory, root stylesheets, and page folders. Set the server directory index to `index.html` (usually the default).
 
-Do not upload only `index.html`: styles, images, and linked pages are separate files. Paths are root-relative, intended for the domain root, not a `/skills-revolution/` subdirectory. Preview over HTTP, not by double-clicking a file. For example: `python3 -m http.server 8000`, then open `http://localhost:8000/`.
+Do not upload only `index.html`: styles, images, and linked pages are separate files. Paths are relative to each page, so the same folder works at a domain root, in a subdirectory, or when opening `index.html` locally. Navigation explicitly links to each page's `index.html`. For an HTTP preview: `python3 -m http.server 8000`, then open `http://localhost:8000/`.
 
 Primary editable pages are `index.html`, `about-us/index.html`, `contact/index.html`, and `conference-2022/index.html`, `conference-2024/index.html`, `conference-2025/index.html`, `conference-2026/index.html`. Their links use `/`, `/about-us/`, `/contact/`, and `/conference-YYYY/`.
 
@@ -25,7 +25,7 @@ The older filenames below remain complete standalone copies for existing links. 
 ## Styling
 
 - `skills-revolution-redesign.css` — shared component stylesheet.
-- `assets/skills-revolution-redesign.css` — additional site styling; imports the root stylesheet, so keep both.
+- `assets/skills-revolution-redesign.css` — additional site styling. Pages link the root stylesheet first, then this file; keep both.
 - `assets/navigation.css` and `assets/static-site.css` — navigation and no-JavaScript fallback.
 
 `assets/site.js` enhances menus, archive programmes, and the contact form. Conference scripts enhance partner presentation and maps. No script fetches the main page content. External maps require an internet connection.
