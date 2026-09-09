@@ -1,5 +1,5 @@
 (() => {
-  const BASE = '/skills-revolution/';
+  const BASE = '/';
   const body = document.body;
   const fragment = body.dataset.fragment;
   const active = body.dataset.page || '';

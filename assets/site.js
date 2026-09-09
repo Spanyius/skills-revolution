@@ -1,5 +1,5 @@
 (() => {
-  const BASE = '/skills-revolution/';
+  const BASE = '/';
   const ASSETS = BASE + 'assets/';
   const VERSION = '20260904-brand';
   const body = document.body;

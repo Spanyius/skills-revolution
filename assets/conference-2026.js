@@ -1,5 +1,5 @@
 (() => {
-  const ASSETS = '/skills-revolution/assets/';
+  const ASSETS = '/assets/';
 
   const links = {
     asa: 'https://automotive-skills-alliance.eu/',
