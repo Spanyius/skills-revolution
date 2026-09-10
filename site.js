@@ -36,7 +36,7 @@
       const message = form.querySelector('[name="message"]')?.value || '';
       const subject = encodeURIComponent('Skills (R)Evolution conference enquiry');
       const bodyText = encodeURIComponent(`Name: ${first} ${last}\nEmail: ${email}\n\n${message}`);
-      window.location.href = `mailto:office@skills-alliance.eu?subject=${subject}&body=${bodyText}`;
+      window.location.href = `mailto:conference@skills-alliance.eu?subject=${subject}&body=${bodyText}`;
     });
   }
 
