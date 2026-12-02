@@ -264,6 +264,39 @@ body[data-page="home"] .sr-facts { grid-template-columns:minmax(0,1.55fr) minmax
 .sr-programme-update__time span { color:#cfe2e8; font-size:.72rem; font-weight:900; letter-spacing:.1em; text-transform:uppercase; }
 .sr-programme-update__time strong { font-size:clamp(1rem,1.7vw,1.25rem); line-height:1.35; }
 
+/* 2027 conference agenda and impact tiles */
+.sr-2027-agenda { width:100%; border-collapse:collapse; text-align:left; }
+.sr-2027-agenda th,
+.sr-2027-agenda td { padding:12px clamp(10px,2.4vw,25px); vertical-align:top; }
+.sr-2027-agenda td { border-top:1px solid var(--line); }
+.sr-2027-agenda thead { color:#fff; background:var(--navy); }
+.sr-2027-agenda .sr-session__time { width:1%; white-space:nowrap; }
+.sr-2027-agenda__part { color:var(--blue-dark); background:var(--soft-blue); }
+.sr-2027-agenda__part th { border-top:1px solid var(--line); font-size:.86rem; text-transform:uppercase; }
+.sr-2027-agenda__part span { display:block; color:var(--navy); font-size:.92rem; font-weight:600; text-transform:none; }
+
+.sr-2027-impact { margin-top:32px; }
+.sr-2027-impact__tiles {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));
+  gap:4px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.sr-2027-impact .sr-2027-impact__tiles li {
+  display:grid;
+  place-items:center;
+  padding:12px;
+  border-inline-start:4px solid var(--teal-dark);
+  color:var(--navy);
+  background:var(--soft-blue);
+  font-size:.9rem;
+  font-weight:750;
+  line-height:1.35;
+  text-align:center;
+}
+
 /* 2027 organiser panels follow the overlapping 2026 conference layout. */
 body[data-page="home"] .sr-2026-partners-section {
   padding-block:clamp(42px,5vw,64px);
@@ -300,7 +333,7 @@ body[data-page="home"] .sr-2026-partner-row--host { z-index:1; margin-left:13%; 
 body[data-page="home"] .sr-2026-partner-copy strong { display:block; margin-top:7px; color:var(--navy); font-size:1.06rem; line-height:1.28; }
 body[data-page="home"] .sr-2026-logo-grid { display:grid; align-items:stretch; gap:12px 16px; min-width:0; }
 body[data-page="home"] .sr-2026-logo-grid--4 { grid-template-columns:repeat(4,minmax(0,1fr)); }
-body[data-page="home"] .sr-2026-logo-grid--single { grid-template-columns:minmax(240px,360px); justify-content:start; }
+body[data-page="home"] .sr-2027-venue-logos { grid-template-columns:minmax(0,320px) minmax(0,240px); }
 body[data-page="home"] .sr-2026-logo-link {
   display:grid;
   min-width:0;
@@ -430,7 +463,6 @@ body[data-page="home"] .sr-2027-wrs-logo { height:96px; max-width:340px; }
   .sr-footer__funding { grid-template-columns:1fr; }
   .sr-footer__funding a { width:min(260px,100%); }
   body[data-page="home"] .sr-2026-logo-grid--4 { grid-template-columns:repeat(2,minmax(0,1fr)); }
-  body[data-page="home"] .sr-2026-logo-grid--single { grid-template-columns:minmax(0,1fr); }
   .sr-article-card__body { min-height:0; }
   .sr-programme-update__time { grid-template-columns:1fr; }
   .sr-programme-summary { grid-template-columns:1fr; }
